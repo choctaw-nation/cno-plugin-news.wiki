@@ -16,3 +16,15 @@ Inits ACF fields and classes with php.
 The Classes escape all user-submitted input and provide a consisten, WordPress-like API (with familiar function naming conventions like `get_the_photo` and `the_photo` to `return` or `echo`, respectively).
 
 Some of these functions are wrappers for existing WP functions: **this is by design**
+
+## Dev Note: (since v1.0)
+
+The `ACF_Image` class is loaded, but is as-of-yet unused. May be used in future versions (if/where "Featured Image" is not used). If your project also uses this class, you should wrap the class initialization in a conditional:
+
+```php
+if ( ! class_exists( 'ACF_Image' ) ) {
+	// require_once the path to the `ACF_Image` class
+}
+```
+
+This will prevent the class from being loaded twice (and throwing an error).
