@@ -6,7 +6,9 @@ Here's a quick overview of what's going on:
 - This plugin uses 2 CPTs, News and Boilerplates, to handle news posts, alongside ACF Pro and Bootstrap.
 - This plugin uses the `ChoctawNation\News` namespace to prevent naming conflicts, and you should see both "ChoctawNation" as a `@package` tag and "News" as a `@subpackage` in the files' header comment blocks.
 - This plugin, like others, is initialized with the `Plugin_Loader` class.
-- Registers 2 Image Sizes: **choctaw-news-preview** (1392x784) and **choctaw-news-single** (2592x1458)
+- Registers 2 Image Sizes:
+  - **choctaw-news-preview** (1392x784)
+  - **choctaw-news-single** (2592x1458)
 
 
 ## Dependencies
