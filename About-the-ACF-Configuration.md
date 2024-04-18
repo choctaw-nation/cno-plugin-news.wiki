@@ -11,7 +11,7 @@ You will have to disable `$this->init_acf();` in `inc/plugin-logic/class-post-ty
 
 Inits ACF fields and classes with php. 
 
-## Classes (/inc/acf/objects)
+## Classes (/inc/acf/classes)
 
 The Classes escape all user-submitted input and provide a consisten, WordPress-like API (with familiar function naming conventions like `get_the_photo` and `the_photo` to `return` or `echo`, respectively).
 
